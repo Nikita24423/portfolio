@@ -9,6 +9,10 @@ export default defineConfig({
           src: "Резюме.pdf",
           dest: ".",
         },
+        {
+          src: "logos",
+          dest: ".",
+        },
       ],
     }),
   ],

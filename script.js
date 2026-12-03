@@ -18,6 +18,10 @@ const DICT = {
     "nav.books": "Книги",
     "nav.contacts": "Контакты",
     "ui.theme": "Тема",
+    "tools.langs": "Языки программирования",
+    "tools.tools": "Технические инструменты",
+    "tools.ai": "ИИ‑инструменты",
+    "tools.credit": "Иконки — из гайда",
     "hero.kicker": "Республика Беларусь · г. Минск · готов к командировкам",
     "hero.subtitle": "Инженер‑программист",
     "hero.lead":
@@ -127,6 +131,10 @@ const DICT = {
     "nav.books": "Books",
     "nav.contacts": "Contacts",
     "ui.theme": "Theme",
+    "tools.langs": "Programming languages",
+    "tools.tools": "Technical tools",
+    "tools.ai": "AI tools",
+    "tools.credit": "Icons from the guide",
     "hero.kicker": "Belarus · Minsk · open to business trips",
     "hero.subtitle": "Software Engineer",
     "hero.lead":
@@ -364,13 +372,14 @@ function initClock() {
 }
 
 function initMarquee() {
-  const track = document.querySelector(".marquee__track");
-  if (!track || track.dataset.cloned === "true") return;
+  document.querySelectorAll(".marquee__track").forEach((track) => {
+    if (track.dataset.cloned === "true") return;
 
-  Array.from(track.children).forEach((node) => {
-    track.appendChild(node.cloneNode(true));
+    Array.from(track.children).forEach((node) => {
+      track.appendChild(node.cloneNode(true));
+    });
+    track.dataset.cloned = "true";
   });
-  track.dataset.cloned = "true";
 }
 
 function clamp(value, min, max) {
