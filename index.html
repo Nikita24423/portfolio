@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title data-i18n="meta.title">Никита Грицов — инженер‑программист</title>
+    <meta
+      name="description"
+      data-i18n-attr="content"
+      data-i18n="meta.description"
+      content="Никита Грицов — инженер‑программист. Full Stack, Telegram‑боты, аналитика данных, СУБД, документация, UML/ER."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="atmos" aria-hidden="true">
+      <span class="atmos__blob atmos__blob--a"></span>
+      <span class="atmos__blob atmos__blob--b"></span>
+      <span class="atmos__blob atmos__blob--c"></span>
+      <span class="atmos__blob atmos__blob--d"></span>
+      <span class="atmos__grain"></span>
+    </div>
+
+    <header class="siteHeader">
+      <div class="shell siteHeader__inner">
+        <a class="brand" href="#top">Грицов Никита</a>
+        <nav class="nav" aria-label="Навигация" data-i18n-attr="aria-label" data-i18n="aria.nav">
+          <a href="#about" data-i18n="nav.about">О себе</a>
+          <a href="#skills" data-i18n="nav.skills">Навыки</a>
+          <a href="#experience" data-i18n="nav.experience">Опыт</a>
+          <a href="#projects" data-i18n="nav.projects">Проекты</a>
+          <a href="#cooperation" data-i18n="nav.cooperation">Сотрудничество</a>
+          <a href="#books" data-i18n="nav.books">Книги</a>
+          <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
+        </nav>
+        <div class="siteHeader__meta">
+          <span class="clock" data-clock>Минск</span>
+          <button class="pill" type="button" id="langToggle" aria-label="Language">RU</button>
+          <button
+            class="pill"
+            type="button"
+            id="themeToggle"
+            aria-label="Переключить тему"
+            data-i18n-attr="aria-label"
+            data-i18n="aria.theme"
+          >
+            <span data-i18n="ui.theme">Тема</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="shell hero__inner">
+          <p class="eyebrow hero__kicker" data-i18n="hero.kicker">
+            Республика Беларусь · г. Минск · готов к командировкам
+          </p>
+          <h1 class="display hero__title"><span>Грицов</span><span>Никита</span></h1>
+          <div class="hero__foot">
+            <div class="hero__intro">
+              <p class="hero__subtitle" data-i18n="hero.subtitle">Инженер‑программист</p>
+              <p class="hero__lead" data-i18n="hero.lead">
+                Нацеленный на результат инженер‑программист с сильным техническим бэкграундом в
+                разработке и работе с данными: сбор и анализ требований, разработка ПО, техдокументация,
+                Telegram‑боты, веб‑разработка (Full Stack), SEO, СУБД, 3D‑моделирование и тестирование ПО.
+              </p>
+            </div>
+            <div class="hero__actions">
+              <div class="cta">
+                <a class="btn btn--solid" href="#contacts" data-i18n="hero.ctaContact">Связаться</a>
+                <a class="btn" href="./Резюме.pdf" download data-i18n="hero.ctaDownload">Скачать резюме (PDF)</a>
+              </div>
+              <div class="quick">
+                <a class="chip" href="mailto:gritsov.nikita24@gmail.com" aria-label="Email">
+                  gritsov.nikita24@gmail.com
+                </a>
+                <a class="chip" href="tel:+375293485412" aria-label="Телефон">
+                  +375&nbsp;29&nbsp;348‑54‑12
+                </a>
+                <a class="chip" href="https://t.me/NikitaGritsov" target="_blank" rel="noreferrer">
+                  Telegram @NikitaGritsov
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <ul class="marquee__track">
+          <li data-i18n="side.focus1">Full Stack веб‑разработка</li>
+          <li data-i18n="side.focus2">Telegram‑боты и автоматизация</li>
+          <li data-i18n="side.focus3">СУБД, проектирование и аналитика</li>
+          <li data-i18n="side.focus4">Документация, UML/ER, API mapping</li>
+          <li data-i18n="side.focus5">Архитектурное проектирование ПО и систем</li>
+          <li data-i18n="side.focus6">Разработка и внедрение заказных решений</li>
+        </ul>
+      </div>
+
+      <section id="about" class="section">
+        <div class="shell section__head">
+          <div>
+            <p class="eyebrow" data-i18n="aria.summary">Кратко</p>
+            <h2 class="display h2" data-i18n="about.title">О себе</h2>
+          </div>
+          <p class="section__note">Минск · БГУИР · ВЭД</p>
+        </div>
+        <div class="shell split split--about">
+          <aside class="facts">
+            <div class="fact">
+              <h3 class="fact__title" data-i18n="side.langTitle">Языки</h3>
+              <ul class="plain">
+                <li data-i18n="side.lang1">Русский — родной</li>
+                <li data-i18n="side.lang2">Белорусский — родной</li>
+                <li data-i18n="side.lang3">English — B2 (документация/переписка)</li>
+              </ul>
+            </div>
+            <div class="fact">
+              <h3 class="fact__title" data-i18n="side.extraTitle">Дополнительно</h3>
+              <ul class="plain">
+                <li data-i18n="side.extra1">Права: категория B</li>
+                <li data-i18n="side.extra2">Git · Docker · RabbitMQ</li>
+              </ul>
+            </div>
+          </aside>
+          <div class="about__body">
+            <p class="lead" data-i18n="about.text">
+              Имею подтвержденный опыт оптимизации отчетности в сфере экспорта продукции (ВЭД) и
+              государственном образовательном секторе. Умею переводить сложные бизнес‑потребности в
+              четкие технические требования и доводить проекты до внедрения.
+            </p>
+            <a class="drawLink" href="#contacts" data-i18n="hero.ctaContact">Связаться</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="shell split">
+          <div class="split__aside">
+            <h2 class="display h2" data-i18n="prof.title">Профессиональные навыки</h2>
+          </div>
+          <ol class="numbered">
+            <li><span class="numbered__num">01</span><span class="numbered__text" data-i18n="prof.1">Сбор и анализ требований</span></li>
+            <li><span class="numbered__num">02</span><span class="numbered__text" data-i18n="prof.2">Управление жизненным циклом требований</span></li>
+            <li><span class="numbered__num">03</span><span class="numbered__text" data-i18n="prof.3">Проектная документация</span></li>
+            <li><span class="numbered__num">04</span><span class="numbered__text" data-i18n="prof.4">UML‑моделирование</span></li>
+            <li><span class="numbered__num">05</span><span class="numbered__text" data-i18n="prof.5">ER‑диаграммы, нормализация</span></li>
+            <li><span class="numbered__num">06</span><span class="numbered__text" data-i18n="prof.6">Документирование API, mapping данных</span></li>
+            <li><span class="numbered__num">07</span><span class="numbered__text" data-i18n="prof.7">Тестирование ПО</span></li>
+            <li><span class="numbered__num">08</span><span class="numbered__text" data-i18n="prof.8">Микросервисы и брокеры сообщений</span></li>
+            <li><span class="numbered__num">09</span><span class="numbered__text" data-i18n="prof.9">SEO оптимизация</span></li>
+          </ol>
+        </div>
+
+        <div class="shell split split--tight">
+          <div class="split__aside">
+            <h2 class="display h2 h2--sm" data-i18n="soft.title">Социальные навыки</h2>
+          </div>
+          <ul class="rows">
+            <li class="rows__item" data-i18n="soft.1">
+              Коммуникация «бизнес ↔ техника», структурирование нечетких требований
+            </li>
+            <li class="rows__item" data-i18n="soft.2">
+              Root Cause Analysis, Data QA и внимательность к качеству данных
+            </li>
+            <li class="rows__item" data-i18n="soft.3">Быстрое погружение в предметные области</li>
+            <li class="rows__item" data-i18n="soft.4">
+              Эффективные встречи/презентации для стейкхолдеров
+            </li>
+            <li class="rows__item" data-i18n="soft.5">Управление задачами и координация</li>
+          </ul>
+        </div>
+
+        <div class="shell split split--tight">
+          <div class="split__aside">
+            <h2 class="display h2 h2--sm" data-i18n="skills.title">Технические инструменты</h2>
+            <p class="asideNote" data-i18n="skills.text">
+              Стек и инструменты, с которыми работаю регулярно.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">C++</span>
+            <span class="tag">C#</span>
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">PHP</span>
+            <span class="tag">React</span>
+            <span class="tag">Prisma ORM</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">MS SQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">Excel</span>
+            <span class="tag">n8n</span>
+            <span class="tag">Docker</span>
+            <span class="tag">RabbitMQ</span>
+            <span class="tag">Git</span>
+            <span class="tag">Jira</span>
+            <span class="tag">MS Project</span>
+            <span class="tag">Bitrix24</span>
+            <span class="tag">Draw.io</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Adobe Photoshop</span>
+            <span class="tag">CapCut</span>
+            <span class="tag">Clipchamp</span>
+            <span class="tag">Canva</span>
+            <span class="tag">3ds Max</span>
+            <span class="tag">Blender</span>
+            <span class="tag">Google Analytics</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="shell section__head">
+          <h2 class="display h2" data-i18n="projects.title">Проекты и активность</h2>
+          <p class="section__note" data-i18n="projects.text">
+            То, что делал руками и внедрял в процессы.
+          </p>
+        </div>
+        <div class="shell work">
+          <article class="work__item work__item--wide">
+            <div class="work__media work__media--1">
+              <span class="work__kind">Desktop</span>
+              <span class="work__index display">01</span>
+            </div>
+            <div class="work__meta">
+              <h3 class="work__title display">«ПДД тест» (Desktop)</h3>
+              <p class="work__cat">Обучающее desktop‑приложение</p>
+            </div>
+            <ul class="plain">
+              <li>Тренировка и проверка знаний правил дорожного движения</li>
+              <li>Фокус на понятный UX и быстрые сценарии прохождения</li>
+            </ul>
+          </article>
+
+          <article class="work__item">
+            <div class="work__media work__media--2">
+              <span class="work__kind">Web</span>
+              <span class="work__index display">02</span>
+            </div>
+            <div class="work__meta">
+              <h3 class="work__title display">Администрирование и прием пациентов</h3>
+              <p class="work__cat">Web · внедрено</p>
+            </div>
+            <ul class="plain">
+              <li>Учет пациентов и администрирование приема</li>
+              <li>Ориентир на надежность данных и удобство операторов</li>
+            </ul>
+          </article>
+
+          <article class="work__item">
+            <div class="work__media work__media--3">
+              <span class="work__kind">Web</span>
+              <span class="work__index display">03</span>
+            </div>
+            <div class="work__meta">
+              <h3 class="work__title display">SafeWalk (Web)</h3>
+              <p class="work__cat">Web‑приложение личной безопасности</p>
+            </div>
+            <ul class="plain">
+              <li>SOS с GPS, маршрут и live‑сопровождение для доверенных контактов</li>
+              <li>Имитация звонка, AI‑диалог (роли) и скрытая активация по встряхиванию</li>
+            </ul>
+          </article>
+
+          <article class="work__item work__item--wide">
+            <div class="work__media work__media--4">
+              <span class="work__kind">AI</span>
+              <span class="work__index display">04</span>
+            </div>
+            <div class="work__meta">
+              <h3 class="work__title display">Финансовый AI‑Аналитик</h3>
+              <p class="work__cat">Дашборды + аналитика + AI чат</p>
+            </div>
+            <ul class="plain">
+              <li>
+                Исследование PoC автономного ИИ‑агента для финансовой аналитики
+              </li>
+              <li>
+                Автозагрузка данных из 1С, Bitrix, Excel и банков вместо ручной отчетности (~27 000 строк)
+              </li>
+              <li>RAG‑архитектура и LLM‑собеседник: аналитика, дашборды и оценка финансовых рисков в диалоге</li>
+            </ul>
+          </article>
+
+          <article class="work__item">
+            <div class="work__media work__media--5">
+              <span class="work__kind">Bot</span>
+              <span class="work__index display">05</span>
+            </div>
+            <div class="work__meta">
+              <h3 class="work__title display">Telegram‑бот с ИИ для отчетности подрядчиков</h3>
+              <p class="work__cat">Автоматизация отчетности</p>
+            </div>
+            <ul class="plain">
+              <li>Сбор отчетов и структурирование данных</li>
+              <li>Снижение ручной нагрузки и ошибок ввода</li>
+            </ul>
+          </article>
+
+          <article class="work__item">
+            <div class="work__media work__media--6">
+              <span class="work__kind">Bot</span>
+              <span class="work__index display">06</span>
+            </div>
+            <div class="work__meta">
+              <h3 class="work__title display">Telegram‑приложение «Мой Институт»</h3>
+              <p class="work__cat">Внедрено в учебный процесс</p>
+            </div>
+            <ul class="plain">
+              <li>Единая точка доступа к полезной информации</li>
+              <li>Ориентир на быстрый доступ с телефона</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="shell section__head">
+          <h2 class="display h2" data-i18n="exp.title">Опыт работы</h2>
+          <p class="section__note" data-i18n="exp.text">
+            Роли, где совмещал ИТ‑эксплуатацию, безопасность и инженерную разработку.
+          </p>
+        </div>
+        <div class="shell">
+          <article class="row">
+            <div class="row__when">04.2026 — настоящее время</div>
+            <div class="row__body">
+              <h3 class="row__title display">
+                <a class="drawLink" href="https://r-nox.ru/contacts/" target="_blank" rel="noreferrer">R-NOX</a>
+              </h3>
+              <p class="row__role" data-i18n="exp.role3">Специалист по работе с ИИ</p>
+              <ul class="plain">
+                <li data-i18n="exp.3.1">
+                  Разработка, настройка и интеграция моделей ML и LLM в информационные системы
+                </li>
+                <li data-i18n="exp.3.2">
+                  Системная аналитика: сбор требований, EDA, ТЗ и проектирование AI‑модулей
+                </li>
+                <li data-i18n="exp.3.3">
+                  Разработка ПО, пайплайнов обработки данных, оптимизация и техдокументация
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="row">
+            <div class="row__when">09.2025 — 01.2026</div>
+            <div class="row__body">
+              <h3 class="row__title display">УП «БЕЛЛЕСЭКСПОРТ»</h3>
+              <p class="row__role" data-i18n="exp.role2">Инженер по защите информации</p>
+              <ul class="plain">
+                <li data-i18n="exp.2.1">Поддержка процессов ИБ и технических мер защиты</li>
+                <li data-i18n="exp.2.2">Оптимизация отчетности в сфере экспорта продукции (ВЭД)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="row">
+            <div class="row__when">09.2024 — 07.2025</div>
+            <div class="row__body">
+              <h3 class="row__title display">
+                УО «Институт переподготовки и повышения квалификации судей, работников
+                прокуратуры, судов и учреждений юстиции БГУ»
+              </h3>
+              <p class="row__role" data-i18n="exp.role1">Системный администратор</p>
+              <ul class="plain">
+                <li data-i18n="exp.1.1">Администрирование и поддержка инфраструктуры</li>
+                <li data-i18n="exp.1.2">
+                  Настройка сетевых устройств, межсетевых экранов, IP‑адресации
+                </li>
+                <li data-i18n="exp.1.3">Сопровождение цифровых процессов (Zoom/Google Meet)</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="shell section__head">
+          <h2 class="display h2" data-i18n="edu.title">Образование</h2>
+          <p class="section__note" data-i18n="edu.text">БГУИР и колледж с отличием.</p>
+        </div>
+        <div class="shell">
+          <article class="row">
+            <div class="row__when">2025 — по настоящее время</div>
+            <div class="row__body">
+              <h3 class="row__title display">БГУИР</h3>
+              <p class="row__line">Факультет компьютерного проектирования</p>
+              <p class="row__line">
+                Специальность: Информационные системы и технологии в бизнес‑менеджменте
+              </p>
+              <p class="row__line row__line--muted">Квалификация: инженер‑программист</p>
+            </div>
+          </article>
+
+          <article class="row">
+            <div class="row__when">2022 — 2025</div>
+            <div class="row__body">
+              <h3 class="row__title display">БГУИР, филиал «Минский радиотехнический колледж»</h3>
+              <p class="row__line">Специальность: Программное обеспечение информационных технологий</p>
+              <p class="row__line row__line--muted">
+                Квалификация: техник‑программист (оператор ЭВМ 5 разряда)
+              </p>
+              <div class="badges">
+                <span class="badge">Диплом с отличием</span>
+                <span class="badge">Лучший выпускник 2025</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="achievements" class="section">
+        <div class="shell section__head">
+          <h2 class="display h2" data-i18n="ach.title">Достижения</h2>
+          <p class="section__note" data-i18n="ach.text">
+            Конкурсы, олимпиады и публичные выступления.
+          </p>
+        </div>
+        <div class="shell cols">
+          <ul class="plain">
+            <li>Победы в международных конкурсах и олимпиадах по базам данных</li>
+            <li>Победы в конкурсах по разработке программ</li>
+            <li>Победитель республиканского этапа «100 Идей для Беларуси»</li>
+            <li>Участник конкурса HACKATON 2025 (Великий камень)</li>
+          </ul>
+          <ul class="plain">
+            <li>
+              Грамота «За отличные успехи в учебе и активное участие в культурно‑массовых
+              мероприятиях, в общественной и творческой жизни колледжа»
+            </li>
+            <li>Представлял проекты БГУИР на выставках (TIBO и др.)</li>
+            <li>Побеждал в написании научных статей</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="certs" class="section">
+        <div class="shell section__head">
+          <h2 class="display h2" data-i18n="certs.title">Сертификация</h2>
+          <p class="section__note" data-i18n="certs.text">Курсы и направления развития.</p>
+        </div>
+        <div class="shell tags">
+          <span class="tag">Data Analysis with R Programming</span>
+          <span class="tag">ECBA (подготовка)</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Big Data</span>
+          <span class="tag">Python</span>
+          <span class="tag">A/B тестирование</span>
+        </div>
+      </section>
+
+      <section id="cooperation" class="section">
+        <div class="shell section__head">
+          <h2 class="display h2" data-i18n="coop.title">Сотрудничество</h2>
+          <p class="section__note" data-i18n="coop.text">
+            Могу подключиться к задаче точечно или взять проект “под ключ” — от идеи и контента до
+            внедрения и поддержки.
+          </p>
+        </div>
+        <div class="shell cols">
+          <div>
+            <h3 class="fact__title" data-i18n="coop.servicesTitle">Что могу сделать</h3>
+            <ul class="plain">
+              <li data-i18n="coop.s5">Разработка и автоматизация</li>
+              <li data-i18n="coop.s1">Создание и редактирование фото с AI</li>
+              <li data-i18n="coop.s2">Создание видео по фотографии</li>
+              <li data-i18n="coop.s3">Идеи и контент (структура, тексты, подача)</li>
+              <li data-i18n="coop.s4">SEO оптимизация</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="fact__title" data-i18n="coop.formatTitle">Формат</h3>
+            <ul class="plain">
+              <li data-i18n="coop.f1">Быстрый аудит → план улучшений → реализация</li>
+              <li data-i18n="coop.f2">Прозрачные договоренности по срокам и результату</li>
+              <li data-i18n="coop.f3">Удобная коммуникация: Telegram / почта</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="books" class="section">
+        <div class="shell section__head">
+          <h2 class="display h2" data-i18n="books.title">Книги: рекомендации и советы</h2>
+          <p class="section__note" data-i18n="books.text">
+            Подборка, которая помогает прокачивать разработку, мышление и работу с требованиями.
+          </p>
+        </div>
+        <div class="shell cols">
+          <div>
+            <h3 class="fact__title" data-i18n="books.devTitle">Разработка</h3>
+            <ul class="plain">
+              <li data-i18n="books.d1">“Clean Code” — Robert C. Martin</li>
+              <li data-i18n="books.d2">“The Pragmatic Programmer” — Andrew Hunt, David Thomas</li>
+              <li data-i18n="books.d3">“Designing Data‑Intensive Applications” — Martin Kleppmann</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="fact__title" data-i18n="books.baTitle">Бизнес‑анализ и коммуникация</h3>
+            <ul class="plain">
+              <li data-i18n="books.b1">BABOK® Guide — для структуры и практик BA</li>
+              <li data-i18n="books.b2">“The Mom Test” — про вопросы и интервью с пользователями</li>
+              <li data-i18n="books.b3">
+                Совет: фиксируйте критерии приемки и примеры данных (Data mapping) до разработки
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" class="section section--contact">
+        <div class="shell section__head">
+          <div>
+            <p class="eyebrow" data-i18n="contacts.reach">Связаться</p>
+            <h2 class="display h2" data-i18n="contacts.title">Контакты</h2>
+          </div>
+          <p class="section__note" data-i18n="contacts.text">
+            Если у вас есть вакансия/проект — напишите, отвечу быстро.
+          </p>
+        </div>
+        <div class="shell">
+          <a class="mail display" href="mailto:gritsov.nikita24@gmail.com">gritsov.nikita24@gmail.com</a>
+        </div>
+        <div class="shell split split--contact">
+          <div class="contactList">
+            <a class="contact" href="tel:+375293485412">
+              <span class="contact__label" data-i18n="contacts.phone">Телефон</span>
+              <span class="contact__value">+375 29 348‑54‑12</span>
+            </a>
+            <a class="contact" href="mailto:gritsov.nikita24@gmail.com">
+              <span class="contact__label">Email</span>
+              <span class="contact__value">gritsov.nikita24@gmail.com</span>
+            </a>
+            <a class="contact" href="https://t.me/NikitaGritsov" target="_blank" rel="noreferrer">
+              <span class="contact__label">Telegram</span>
+              <span class="contact__value">@NikitaGritsov</span>
+            </a>
+            <a class="contact" href="https://hh.ru/resume/gritsov" target="_blank" rel="noreferrer">
+              <span class="contact__label">hh.ru</span>
+              <span class="contact__value">Профиль</span>
+            </a>
+            <a
+              class="contact"
+              href="https://www.linkedin.com/in/%D0%BD%D0%B8%D0%BA%D0%B8%D1%82%D0%B0-%D0%B3%D1%80%D0%B8%D1%86%D0%BE%D0%B2-7b7625387/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="contact__label">LinkedIn</span>
+              <span class="contact__value">никита‑грицов‑7b7625387</span>
+            </a>
+          </div>
+          <div class="gifSlot">
+            <img class="gifSlot__img" src="./contacts.gif" alt="" loading="lazy" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="siteFoot">
+      <div class="shell siteFoot__inner">
+        <span>
+          © <span id="year"></span> <span data-i18n="footer.name">Никита Грицов</span>
+        </span>
+        <span class="siteFoot__sep">·</span>
+        <span class="muted" data-i18n="footer.role">Инженер‑программист</span>
+        <span class="siteFoot__spacer"></span>
+        <span class="clock" data-clock>Минск</span>
+        <a class="drawLink" href="#top" data-i18n="footer.top">Наверх</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
