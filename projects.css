@@ -1,3 +1,5 @@
+@import "./mobile.css";
+
 /* ---------- project tiles deck (ether.dev-style) ---------- */
 .deck{
   position:relative;
@@ -290,10 +292,51 @@
 .drawer__cta{ margin-top:4px; }
 body.drawer-open{ overflow:hidden; }
 
+/* ---------- mobile: tiles as a flat grid, drawer fullscreen ---------- */
+@media (max-width:900px){
+  .deck{ margin-top:56px; padding:56px 0 64px; }
+  .deck__title{ max-width:15ch; font-size:clamp(30px,8.4vw,48px); }
+  .deck__note{ max-width:44ch; font-size:14px; }
+  .deck__viewport{ padding:22px 15px 10px; gap:12px; overflow:visible; }
+  .deck__row,
+  .deck__row:nth-child(2),
+  .deck__row:nth-child(3){
+    left:auto;
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+    width:100%;
+    transform:none;
+  }
+  .deck__row:nth-child(n+2){ display:none; }
+  .tile{ width:auto; min-height:160px; padding:14px; border-radius:20px; }
+  .tile:hover,
+  .tile:focus-visible{
+    transform:none;
+    box-shadow:0 18px 40px -22px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.22);
+  }
+  .tile:active{ transform:scale(.98); }
+  .tile__ui{ height:52px; }
+  .tile__title{ font-size:15px; }
+}
 @media (max-width:640px){
-  .tile{ width:212px; min-height:174px; }
-  .deck__title{ font-size:clamp(30px,8.4vw,44px); }
-  .drawer__panel{ width:100%; border-radius:0; border-left:0; }
+  .drawer__panel{ width:100%; height:100dvh; border-radius:0; border-left:0; }
+  .drawer__head{ padding:calc(16px + env(safe-area-inset-top)) 16px 0; }
+  .drawer__body{
+    padding:14px 16px calc(24px + env(safe-area-inset-bottom));
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+  }
+  .drawer__title{ font-size:clamp(26px,7.4vw,34px); }
+  .drawer__close{ width:44px; height:44px; }
+  .drawer__cta{ width:100%; }
+}
+@media (max-width:340px){
+  .deck__viewport{ padding-left:12px; padding-right:12px; }
+  .deck__row,
+  .deck__row:nth-child(2),
+  .deck__row:nth-child(3){ grid-template-columns:1fr; }
+  .tile{ min-height:140px; }
 }
 @media (prefers-reduced-motion:reduce){
   .tile,
