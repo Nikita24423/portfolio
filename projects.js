@@ -1,3 +1,5 @@
+import "./projects.css";
+
 const PROJECTS = {
   1: {
     color: "#D6452E",
@@ -144,8 +146,90 @@ const DECK_TEXT = {
   },
 };
 
+const DECK_LAYOUT = [
+  [
+    { id: 1, ui: "chart", bars: [34, 58, 44, 76, 62, 88] },
+    { id: 2, ui: "list", widths: [86, 64, 74] },
+    { id: 4, ui: "chat" },
+    { id: 5, ui: "meter", widths: [72, 48, 86] },
+    { id: 3, ui: "chart", bars: [52, 38, 70, 46, 84, 60] },
+    { id: 6, ui: "list", widths: [70, 88, 56] },
+  ],
+  [
+    { id: 3, ui: "list", widths: [78, 58, 84] },
+    { id: 6, ui: "chat" },
+    { id: 1, ui: "meter", widths: [64, 82, 50] },
+    { id: 4, ui: "chart", bars: [40, 66, 54, 80, 48, 72] },
+    { id: 2, ui: "meter", widths: [80, 56, 68] },
+    { id: 5, ui: "chat" },
+  ],
+  [
+    { id: 5, ui: "chat" },
+    { id: 3, ui: "meter", widths: [70, 44, 88] },
+    { id: 2, ui: "chart", bars: [46, 72, 58, 90, 66, 50] },
+    { id: 6, ui: "list", widths: [82, 60, 72] },
+    { id: 4, ui: "meter", widths: [76, 52, 90] },
+    { id: 1, ui: "list", widths: [66, 80, 52] },
+  ],
+];
+
 function getLang() {
   return document.documentElement.dataset.lang === "en" ? "en" : "ru";
+}
+
+function tileMarkup(t) {
+  const p = PROJECTS[t.id];
+  const lang = getLang();
+  const title = (p[lang] || p.ru).title;
+  const num = String(t.id).padStart(2, "0");
+  let ui;
+  if (t.ui === "chart") {
+    ui = `<span class="tile__ui tile__ui--chart" aria-hidden="true">${t.bars
+      .map((h) => `<i style="--h:${h}%"></i>`)
+      .join("")}</span>`;
+  } else if (t.ui === "list") {
+    ui = `<span class="tile__ui tile__ui--list" aria-hidden="true">${t.widths
+      .map((w) => `<i style="--w:${w}%"></i>`)
+      .join("")}</span>`;
+  } else if (t.ui === "meter") {
+    ui = `<span class="tile__ui tile__ui--meter" aria-hidden="true">${t.widths
+      .map((w) => `<i style="--w:${w}%"></i>`)
+      .join("")}</span>`;
+  } else {
+    ui = `<span class="tile__ui tile__ui--chat" aria-hidden="true"><i></i><i></i><i></i></span>`;
+  }
+  return (
+    `<button class="tile tile--${t.id}" type="button" data-project="${t.id}" aria-haspopup="dialog">` +
+    `<span class="tile__top"><span class="tile__kind">${p.kind}</span><span class="tile__num">${num}</span></span>` +
+    ui +
+    `<span class="tile__title" data-project-title="${t.id}">${title}</span>` +
+    `</button>`
+  );
+}
+
+function buildDeck() {
+  if (document.getElementById("showcase")) return;
+  const lang = getLang();
+  const ui = DECK_TEXT[lang] || DECK_TEXT.ru;
+  const section = document.createElement("section");
+  section.id = "showcase";
+  section.className = "deck";
+  section.setAttribute("aria-labelledby", "deckTitle");
+  section.innerHTML =
+    `<div class="shell deck__head">` +
+    `<p class="eyebrow" data-deck-i18n="eyebrow">${ui.eyebrow}</p>` +
+    `<h2 id="deckTitle" class="display deck__title" data-deck-i18n="title">${ui.title}</h2>` +
+    `<p class="deck__note" data-deck-i18n="note">${ui.note}</p>` +
+    `</div>` +
+    `<div class="deck__viewport">` +
+    DECK_LAYOUT.map((row) => `<div class="deck__row">${row.map(tileMarkup).join("")}</div>`).join("") +
+    `</div>`;
+  const anchor = document.getElementById("experience");
+  if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(section, anchor);
+  else {
+    const main = document.querySelector("main");
+    if (main) main.appendChild(section);
+  }
 }
 
 function buildDrawer() {
@@ -304,4 +388,5 @@ new MutationObserver(() => renderDeck()).observe(document.documentElement, {
   attributeFilter: ["data-lang", "lang"],
 });
 
+buildDeck();
 renderDeck();

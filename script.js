@@ -1,3 +1,5 @@
+import "./projects.js";
+
 const THEME_KEY = "ng_theme";
 const LANG_KEY = "ng_lang";
 
